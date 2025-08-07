@@ -1,0 +1,12 @@
+openai-whisper
+torch
+ipython
+jupyter
+transformers
+transformers==4.41.2
+ffmpeg-python
+gradio
+pydub
+numpy
+scipy
+
